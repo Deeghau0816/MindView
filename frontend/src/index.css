@@ -1,1 +1,38 @@
+@import "@fontsource-variable/nunito";
 @import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito Variable", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: "Nunito Variable", sans-serif;
+  background-color: #f0fdfa;
+}
+
+button {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible {
+  outline: 3px solid #0f766e;
+  outline-offset: 4px;
+}
+
+::selection {
+  background-color: #99f6e4;
+  color: #134e4a;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
